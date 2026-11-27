@@ -1,10 +1,13 @@
 # findJoeys
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-4.x%2B-3178C6?logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white)
 ![No Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
+![Cassidoo.co](https://img.shields.io/badge/Cassidoo.co-Newsletter-yellow)
+
+## Cassidoo Newsletter Mon, 16 Nov 2026
 
 A [kangaroo word](https://kangaroowords.com/list/) contains a shorter synonym (its "joey") whose letters appear in order, but not necessarily consecutively. Given a lowercase word and a list of its synonyms, `findJoeys(word, synonyms)` returns all the joeys in the list's original order.
 
